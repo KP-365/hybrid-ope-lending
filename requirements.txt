@@ -1,8 +1,13 @@
-# Pin exact versions once the environment is settled, e.g. from Colab: pip freeze | grep -iE "pandas|numpy|..."
-kagglehub==1.0.2
-pandas>=2.0
-numpy
-matplotlib
-seaborn
-pyarrow
+# Python 3.13 on Google Colab (GPU runtime)
+kagglehub==1.0.3
+pandas==2.2.3
+numpy==2.4.6
+scipy==1.16.3
+scikit-learn==1.6.1
+xgboost==3.4.1
+torch==2.14.1
+ctgan==0.13.0
+matplotlib==3.10.0
+seaborn==0.13.2
+pyarrow==23.0.1
 jupyter
