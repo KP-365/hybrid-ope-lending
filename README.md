@@ -25,14 +25,14 @@ This repository builds a **known-truth thinning testbed** on 358,894 finished Le
 
 | Path | Purpose |
 |---|---|
-| `cleaning/real_data_processing.ipynb` | Data cleaning and leak removal |
-| `XGBModel/Model1propensity.ipynb` | Propensity model (approval) and leak diagnosis |
-| `XGBModel/Model2propensity.ipynb` | Outcome model (repayment). Despite the file name, this is the outcome model |
-| `cutoff_check_v2.ipynb` | H3: support below credit score 660, ESS and maximum weight (Figure D1) |
-| `DM_IPS_DR_Hypothesis.ipynb` | Thinning testbed, DM / IPS / DR baselines and bootstrap |
-| `hybrid_dr_generator_combined.ipynb` | Final experiment: TVAE, hybrid estimator, half-shrink, Su shrinkage, naive generator, 50-seed benchmark, unit tests, refit check |
-| `H8_rolling_test.ipynb` | H8: rolling out-of-time test of propensity and outcome models |
-| `archive/` | Earlier versions kept for transparency (not needed to reproduce results) |
+| [`cleaning/real_data_processing.ipynb`](archive/cleaning/real_data_processing.ipynb) | Data cleaning and leak removal |
+| [`XGBModel/Model1propensity.ipynb`](XGBModel/Model1propensity.ipynb) | Propensity model (approval) and leak diagnosis |
+| [`XGBModel/Model2propensity.ipynb`](XGBModel/Model2propensity.ipynb) | Outcome model (repayment). Despite the file name, this is the outcome model |
+| [`cutoff_check_v2.ipynb`](cutoff_check_v2.ipynb) | H3: support below credit score 660, ESS and maximum weight (Figure D1) |
+| [`DM_IPS_DR_Hypothesis.ipynb`](DM_IPS_DR_Hypothesis.ipynb) | Thinning testbed, DM / IPS / DR baselines and bootstrap |
+| [`hybrid_dr_generator_combined.ipynb`](hybrid_dr_generator_combined.ipynb) | Final experiment: TVAE, hybrid estimator, half-shrink, Su shrinkage, naive generator, 50-seed benchmark, unit tests, refit check |
+| [`H8_rolling_test.ipynb`](H8_rolling_test.ipynb) | H8: rolling out-of-time test of propensity and outcome models |
+| [`archive/`](archive/) | Earlier versions kept for transparency (not needed to reproduce results) |
 
 ## How to run
 
